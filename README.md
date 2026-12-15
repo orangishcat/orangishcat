@@ -18,9 +18,9 @@ hey this seems similar to the stuff i've listed on my [website](https://orangish
 If you've never heard of the VEX AI competition
 before, it's essentially [VEX V5](https://www.vexrobotics.com/v5) but everything must be done fully autonomously with no driver control.
 
-| Our practice field for the 2026 season | Our robot kinda working and picking up things                                           |
-| -------------------------------------- | --------------------------------------------------------------------------------------- |
-| ![Pushback](assets/pushback.avif)      | ![![Vex AI 2026](https://orangishcat.dev/vex-ai-2026.mov)](assets/vex-ai-thumbnail.png) |
+| Our practice field for the 2026 season |
+| -------------------------------------- |
+| ![Pushback](assets/pushback.avif)      |
 
 We didn't do _that_ great in last year's competition (roughly 50th percentile in Worlds) but we're starting off stronger this year.
 
