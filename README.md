@@ -60,4 +60,4 @@ And much more... check out my [projects](https://orangishcat.dev/projects) and [
 
 ---
 
-<img src="assets/cat.apng" width="256" style="image-rendering: pixelated"/>
+<img src="assets/portfolio/cat.apng" width="256" style="image-rendering: pixelated"/>
